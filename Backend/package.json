@@ -4,11 +4,11 @@
   "description": "Backend for RASS Engineering & Construction",
   "main": "dist/server.js",
   "scripts": {
-  "start": "node dist/server.js",
-  "dev": "nodemon --exec \"ts-node --transpile-only\" src/server.ts",
-  "build": "tsc",
-  "test": "echo \"Error: no test specified\" && exit 1"
-},
+    "start": "node init && node dist/server.js",
+    "dev": "node init && nodemon --exec \"ts-node --transpile-only\" src/server.ts",
+    "build": "node init && tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cloudinary": "^1.41.0",
